@@ -1,0 +1,2 @@
+Guest: True
+Camille: False

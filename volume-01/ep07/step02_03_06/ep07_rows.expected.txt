@@ -1,0 +1,4 @@
+{'name': 'Emily', 'copies': '2'}
+{'name': 'Lena', 'copies': '0'}
+{'name': 'Camille', 'copies': '1'}
+{'name': 'Valeria', 'copies': ''}

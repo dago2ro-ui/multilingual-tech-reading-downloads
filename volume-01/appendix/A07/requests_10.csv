@@ -1,0 +1,3 @@
+﻿name,copies,country,age,grade,language,department,attendance,payment,status
+Emily,2,USA,20,2,English,Science,Yes,Paid,Confirmed
+Lena,0,Germany,21,3,German,Economics,Yes,Unpaid,Pending

@@ -1,0 +1,2 @@
+{'name': 'Emily', 'copies': '2', 'country': 'USA', 'age': '20', 'grade': '2', 'language': 'English', 'department': 'Science', 'attendance': 'Yes', 'payment': 'Paid', 'status': 'Confirmed'}
+{'name': 'Lena', 'copies': '0', 'country': 'Germany', 'age': '21', 'grade': '3', 'language': 'German', 'department': 'Economics', 'attendance': 'Yes', 'payment': 'Unpaid', 'status': 'Pending'}

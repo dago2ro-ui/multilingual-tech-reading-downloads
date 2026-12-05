@@ -1,0 +1,4 @@
+Emily → 2
+Lena → 0
+Camille → 1
+Valeria → 保留

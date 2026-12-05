@@ -1,0 +1,2 @@
+Camille: 1
+Lena: 0

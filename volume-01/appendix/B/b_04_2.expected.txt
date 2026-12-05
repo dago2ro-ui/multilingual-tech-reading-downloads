@@ -1,0 +1,5 @@
+Guest → 未回答：回答をお願いする
+Lena → 追加印刷なし
+Emily → 印刷予定
+Valeria → 保留：明日確認する
+Camille → 印刷予定

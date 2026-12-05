@@ -1,0 +1,3 @@
+Valeriaあり: True
+Guestなし: True
+Valeriaなし: False

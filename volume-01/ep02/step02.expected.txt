@@ -1,0 +1,5 @@
+Camille: True
+希望部数: 1
+Valeria: True
+Lena: True
+Guest: False

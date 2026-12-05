@@ -1,0 +1,2 @@
+{'Emily': 2, 'Lena': 0, 'Camille': 1, 'Valeria': None, 'Noah': 3}
+{'Alex': '数字として読めない', 'Mika': '負の部数：要確認'}
